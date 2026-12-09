@@ -51,7 +51,7 @@ function calculateUsageStatistics(teams, predicateFn){
             dexNumber: [...document.getElementById("pokemonOptions")
                 .getElementsByClassName('monOption')]
                 .find(el => el.innerHTML === mon && el.hasAttribute('dexNumber'))
-                .getAttribute('dexNumber'),
+                ?.getAttribute('dexNumber'),
             percentageOfTeams: ((numMons / teams.length) * 100),
             percentageOfAllMons: ((numMons / totalMons) * 100)
         });
