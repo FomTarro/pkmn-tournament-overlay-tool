@@ -176,6 +176,7 @@ function addPlayer(existingData) {
                 const entry = findPlayerByUuid(playerData.uuid)
                 if (entry) {
                     entry[`item${monIndex}`] = itemInput.value;
+                    populateUsageDisplay();
                 }
             });
         }

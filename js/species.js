@@ -5506,6 +5506,16 @@ const ITEMS = [
     base: "Hawlucha"
   },
   {
+    name: "Heatranite",
+    type: "Mega Stone",
+    base: "Heatran"
+  },
+  {
+    name: "Heracronite",
+    type: "Mega Stone",
+    base: "Heracross"
+  },
+  {
     name: "Houndoominite",
     type: "Mega Stone",
     base: "Houndoom"
@@ -5575,6 +5585,11 @@ const ITEMS = [
     name: "Meowsticite",
     type: "Mega Stone",
     base: "Meowstic"
+  },
+  {
+    name: "Metagrossite",
+    type: "Mega Stone",
+    base: "Metagross"
   },
   {
     name: "Mewtwonite X",
@@ -5681,6 +5696,11 @@ const ITEMS = [
     base: "Steelix"
   },
   {
+    name: "Swampertite",
+    type: "Mega Stone",
+    base: "Swampert"
+  },
+  {
     name: "Tatsugirinite",
     type: "Mega Stone",
     // TODO: this needs to accomodate multiple base formes, just like Meowstic
@@ -5692,7 +5712,7 @@ const ITEMS = [
     base: "Tyranitar"
   },
   {
-    name: "Venasaurite",
+    name: "Venusaurite",
     type: "Mega Stone",
     base: "Venusaur"
   },
